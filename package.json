@@ -15,7 +15,7 @@
         "preview": "vite preview"
     },
     "devDependencies": {
-        "@vitejs/plugin-vue": "^6.0.11",
+        "@vitejs/plugin-vue": "^6.1.1",
         "typescript": "^7.0.2",
         "vite": "^8.4.1"
     },
